@@ -35,51 +35,52 @@ darker_background    = "#808898"
 lighter_background   = "#C2C4C8"
 
 foreground           = "#000000"
-dark_foreground      = "#676F7E"
+dark_foreground      = "#808898"
 light_foreground     = "#585A6A"
 bright_foreground    = "#000000"
 muted                = "#585A6A"
 
 # Semantic colors without a color0..color15 slot.
-orange               = "#B9551D"   # battery/low indicators; not yellow
-brown                = "#856E51"
+orange               = "#C2591E"   # battery/low indicators; not yellow
+brown                = "#8B7355"
 
 # Semantic names the templates consume, spelled out so `omarchy agent look
 # theme` and the theme contract read the same palette the resolver derives
 # from color0..color15 below. Same values, no visual change.
 red                  = "#C23D3D"
-yellow               = "#8D6D2B"
+yellow               = "#B18935"
 green                = "#4A7A5A"
-cyan                 = "#4E7777"
+cyan                 = "#5A8A8A"
 blue                 = "#4A6DA0"
 magenta              = "#B24D7A"
-bright_red           = "#C83D3D"
-bright_yellow        = "#886C20"
-bright_green         = "#4E775C"
-bright_cyan          = "#507676"
-bright_blue          = "#5073A6"
-bright_magenta       = "#BE427B"
+bright_red           = "#CF5555"
+bright_yellow        = "#AC8A29"
+bright_green         = "#5A8A6A"
+bright_cyan          = "#679797"
+bright_blue          = "#5A7DB0"
+bright_magenta       = "#C86090"
 
 # ── Hyprland borders ───────────────────────────────────────────────────────
 hyprland_active_border   = "#B24D7A"
 hyprland_inactive_border = "#9497A6"
 
 # ── ANSI 16-color palette (canonical) ──────────────────────────────────────
+# The original screenshot-extracted CDE palette. Every color clears the
+# contract's 3:1 floor on the cream canvas except the two yellows and bright
+# cyan, each nudged darker (hue+saturation preserved) to reach ~3.05:1.
 color0  = "#FFF7E9"   # black   (pinned to background/canvas by the resolver)
 color1  = "#C23D3D"   # red
 color2  = "#4A7A5A"   # green
-color3  = "#8D6D2B"   # yellow (darkened from screenshot-extracted #C4983B for
-                      #         WCAG 4.5:1 on cream; hue preserved)
+color3  = "#B18935"   # yellow  (nudged from #C4983B to clear 3:1)
 color4  = "#4A6DA0"   # blue
 color5  = "#B24D7A"   # magenta (rose accent)
-color6  = "#4E7777"   # cyan
+color6  = "#5A8A8A"   # cyan
 color7  = "#000000"   # white   (ink — foreground)
 color8  = "#585A6A"   # br black  (muted)
-color9  = "#C83D3D"   # br red
-color10 = "#4E775C"   # br green
-color11 = "#886C20"   # br yellow (darkened from screenshot-extracted #D4B04B,
-                      #           4.5:1 on cream; hue preserved)
-color12 = "#5073A6"   # br blue
-color13 = "#BE427B"   # br magenta
-color14 = "#507676"   # br cyan
+color9  = "#CF5555"   # br red
+color10 = "#5A8A6A"   # br green
+color11 = "#AC8A29"   # br yellow (nudged from #D4B04B to clear 3:1)
+color12 = "#5A7DB0"   # br blue
+color13 = "#C86090"   # br magenta
+color14 = "#679797"   # br cyan  (nudged from #6A9A9A to clear 3:1)
 color15 = "#000000"   # br white  (bright foreground)
