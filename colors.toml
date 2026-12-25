@@ -14,9 +14,13 @@ mode = "light"
 # color0/color7 are pinned to background/foreground by the resolver, so the
 # inverted light-theme ANSI (black = chrome, white = ink) is intentional.
 
-# ── Structure ────────────────────────────────────────────────────────────────
 accent               = "#B24D7A"
-selection            = "#B24D7A"
+# `selection` is the highlight the generated apps measure foreground against
+# (btop, fcitx5, hermes, t3code, the generated Neovim spec): a 30% rose wash
+# of the cream canvas, so black ink on it reads at 13.2:1 and the rose accent
+# still stands out at 3.1:1. Terminals and GTK keep the slot-exact rose via
+# selection_background/selection_foreground below.
+selection            = "#E8C4C8"
 selection_background = "#B24D7A"
 selection_foreground = "#FFFFFF"
 
@@ -33,10 +37,28 @@ lighter_background   = "#C2C4C8"
 foreground           = "#000000"
 dark_foreground      = "#676F7E"
 light_foreground     = "#585A6A"
+bright_foreground    = "#000000"
+muted                = "#585A6A"
 
 # Semantic colors without a color0..color15 slot.
 orange               = "#B9551D"   # battery/low indicators; not yellow
 brown                = "#856E51"
+
+# Semantic names the templates consume, spelled out so `omarchy agent look
+# theme` and the theme contract read the same palette the resolver derives
+# from color0..color15 below. Same values, no visual change.
+red                  = "#C23D3D"
+yellow               = "#8D6D2B"
+green                = "#4A7A5A"
+cyan                 = "#4E7777"
+blue                 = "#4A6DA0"
+magenta              = "#B24D7A"
+bright_red           = "#C83D3D"
+bright_yellow        = "#886C20"
+bright_green         = "#4E775C"
+bright_cyan          = "#507676"
+bright_blue          = "#5073A6"
+bright_magenta       = "#BE427B"
 
 # ── Hyprland borders ───────────────────────────────────────────────────────
 hyprland_active_border   = "#B24D7A"
