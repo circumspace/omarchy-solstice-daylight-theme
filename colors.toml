@@ -8,11 +8,10 @@ mode = "light"
 # Trough   #9497A6  scrollbar troughs, recessed surfaces
 # Rose     #B24D7A  selection, active titlebar, focus, hover highlight
 #
-# ANSI palette given in the canonical color0..color15 form; Omarchy's resolver
-# (omarchy-theme-color) maps color1..color6 / color9..color14 back to the
-# semantic red/green/yellow/blue/magenta/cyan names the templates consume.
-# color0/color7 are pinned to background/foreground by the resolver, so the
-# inverted light-theme ANSI (black = chrome, white = ink) is intentional.
+# The semantic keys below are the single source of truth; the resolver derives
+# the canonical color0..color15 ANSI slots from them, exactly like the stock
+# themes. (color0/color7 pin to background/foreground, so the inverted
+# light-theme ANSI — black = chrome, white = ink — is intentional.)
 
 accent               = "#B24D7A"
 # `selection` is the highlight the generated apps measure foreground against
@@ -40,13 +39,10 @@ light_foreground     = "#585A6A"
 bright_foreground    = "#000000"
 muted                = "#585A6A"
 
-# Semantic colors without a color0..color15 slot.
+# Semantic colors the templates consume (the resolver derives the canonical
+# color0..color15 ANSI slots from these).
 orange               = "#C2591E"   # battery/low indicators; not yellow
 brown                = "#8B7355"
-
-# Semantic names the templates consume, spelled out so `omarchy agent look
-# theme` and the theme contract read the same palette the resolver derives
-# from color0..color15 below. Same values, no visual change.
 red                  = "#C23D3D"
 yellow               = "#B18935"
 green                = "#4A7A5A"
@@ -68,19 +64,3 @@ hyprland_inactive_border = "#9497A6"
 # The original screenshot-extracted CDE palette. Every color clears the
 # contract's 3:1 floor on the cream canvas except the two yellows and bright
 # cyan, each nudged darker (hue+saturation preserved) to reach ~3.05:1.
-color0  = "#FFF7E9"   # black   (pinned to background/canvas by the resolver)
-color1  = "#C23D3D"   # red
-color2  = "#4A7A5A"   # green
-color3  = "#B18935"   # yellow  (nudged from #C4983B to clear 3:1)
-color4  = "#4A6DA0"   # blue
-color5  = "#B24D7A"   # magenta (rose accent)
-color6  = "#5A8A8A"   # cyan
-color7  = "#000000"   # white   (ink — foreground)
-color8  = "#585A6A"   # br black  (muted)
-color9  = "#CF5555"   # br red
-color10 = "#5A8A6A"   # br green
-color11 = "#AC8A29"   # br yellow (nudged from #D4B04B to clear 3:1)
-color12 = "#5A7DB0"   # br blue
-color13 = "#C86090"   # br magenta
-color14 = "#679797"   # br cyan  (nudged from #6A9A9A to clear 3:1)
-color15 = "#000000"   # br white  (bright foreground)
