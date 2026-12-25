@@ -3,7 +3,7 @@
 A Solaris CDE-inspired light theme with grey-lavender chrome, a warm cream
 canvas, and rose accents.
 
-![Solstice Daylight](screenshots/daylight.png)
+![Solstice Daylight](preview.png)
 
 ## Install
 
@@ -16,7 +16,7 @@ omarchy theme install https://github.com/circumspace/omarchy-solstice-daylight-t
 Eleven CDE-inspired wallpapers are included. Cycle through them with
 `omarchy theme bg next`.
 
-![Solstice Daylight backgrounds](backgrounds.jpg)
+![Solstice Daylight backgrounds]
 
 The 6K backdrops are generated from
 [NsCDE](https://github.com/NsCDE/NsCDE) XPM tile patterns and recolored to the
@@ -37,12 +37,11 @@ Omarchy generates terminal, editor, and application themes from
 
 ## CDE details
 
-The theme includes sharp-cornered GTK 3/4 styling and a matching Chromium frame
-tint. GTK loads user CSS at startup, so restart GTK applications after switching
-into or out of this theme.
+The theme includes a matching Chromium frame tint. GTK applications pick up
+the chrome, selection, and accent colors from `colors.toml` through Omarchy's
+generated templates, like the stock themes.
 
 Detailed color values and their provenance are documented in
-[`palette.txt`](palette.txt).
 
 ## Solstice family
 
