@@ -1,60 +1,47 @@
-# Solstice Daylight for Omarchy
+# Solstice — Daylight
 
-A Solaris CDE-inspired light theme with grey-lavender chrome, a warm cream
-canvas, and rose accents.
+An ivory desktop with lavender panels and rose highlights, inspired by Solaris 9 screenshots and the [B00merang Solaris 9 theme](https://github.com/B00merang-Project/Solaris-9). Sage additions and steel-blue paths stand apart in the terminal.
 
-![Solstice Daylight](preview.png)
+![Solstice Daylight with Neovim, btop, a terminal and Folio on the lavender and dusty rose Solyaris wallpaper](preview.png)
 
 ## Install
 
-```sh
+```bash
 omarchy theme install https://github.com/circumspace/omarchy-solstice-daylight-theme
 ```
 
-## Backgrounds
+Select **Solstice Daylight** in the theme picker. For a manual install, clone the repository instead:
 
-Eleven CDE-inspired wallpapers are included. Cycle through them with
-`omarchy theme bg next`.
-
-![Solstice Daylight backgrounds]
-
-The 6K backdrops are generated from
-[NsCDE](https://github.com/NsCDE/NsCDE) XPM tile patterns and recolored to the
-Solstice Daylight palette.
+```bash
+git clone https://github.com/circumspace/omarchy-solstice-daylight-theme ~/.config/omarchy/themes/solstice-daylight
+omarchy theme set solstice-daylight
+```
 
 ## Palette
 
 | Role | Color |
 | --- | --- |
-| Background | `#FFF7E9` |
-| Foreground | `#000000` |
-| Chrome | `#AEB2C3` |
-| Accent | `#B24D7A` |
-| Recessed surface | `#9497A6` |
+| Canvas | `#FFF7E9` |
+| Body text | `#000000` |
+| Focused window and terminal selection | `#B24D7A` |
+| Selected terminal text | `#FFFFFF` |
+| Inactive window | `#9497A6` |
+| Prompts and btop selected text | `#843860` |
+| btop selected row | `#DAC3D3` |
 
-Omarchy generates terminal, editor, and application themes from
-[`colors.toml`](colors.toml).
+Omarchy generates the terminal, editor and shell palettes from [`colors.toml`](colors.toml). The six standard terminal hues and their six bright variants use deeper ink for emphasis. The lowest contrast among these twelve colors is 4.80:1 on the canvas. Selected text in btop has 4.69:1 contrast against its row.
 
-## CDE details
+## Wallpapers and bar
 
-The theme includes a matching Chromium frame tint. GTK applications pick up
-the chrome, selection, and accent colors from `colors.toml` through Omarchy's
-generated templates, like the stock themes.
+The preview shows **Solyaris** with the transparent top bar and four equally sized, undimmed windows. The theme leaves your bar layout, fonts, window corners and opacity settings alone.
 
-Detailed color values and their provenance are documented in
+The [eleven 6K wallpapers](backgrounds/) use [NsCDE](https://github.com/NsCDE/NsCDE) tile patterns at 8× scale. Their colors keep the clock, logo and workspace indicators visible through a clear bar. Cycle wallpapers with `omarchy theme bg next`. For a busy personal photo, try `omarchy bar background glassy` or `omarchy bar background opaque`. Use `omarchy bar background none` to return to a clear bar.
 
-## Solstice family
+Captured with [Omarchy Theme Photograph](https://github.com/andreas-bylund/omarchy-theme-photograph).
 
-- [Solstice Nightwatch](https://github.com/circumspace/omarchy-solstice-nightwatch-theme)
-  — dark violet and rose
-- [Solstice Crimson](https://github.com/circumspace/omarchy-solstice-crimson-theme)
-  — original Solaris CDE Crimson4 palette
+## Other Solstice themes
 
-## Credits
-
-- Solaris 9 CDE desktop captures
-- [B00merang Project's Solaris 9 theme](https://github.com/B00merang-Project/Solaris-9)
-- [NsCDE](https://github.com/NsCDE/NsCDE)
+[Crimson](https://github.com/circumspace/omarchy-solstice-crimson-theme) · [Nightwatch](https://github.com/circumspace/omarchy-solstice-nightwatch-theme) · [Reef](https://github.com/circumspace/omarchy-solstice-reef-theme) · [Duskwatch](https://github.com/circumspace/omarchy-solstice-duskwatch-theme)
 
 ## License
 
