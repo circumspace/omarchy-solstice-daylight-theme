@@ -1,41 +1,43 @@
-# Solstice — Daylight
+# Solstice — Tundra
 
-An ivory desktop with lavender panels and rose highlights, inspired by Solaris 9 screenshots and the [B00merang Solaris 9 theme](https://github.com/B00merang-Project/Solaris-9). Sage additions and steel-blue paths stand apart in the terminal.
+A sage desktop with deep teal focus and bar surfaces, apricot selections, and stone and teal wallpapers, based on the [CDE Tundra palette](https://github.com/cdesktopenv/cde/blob/master/cde/programs/palettes/Tundra.dp). The theme replaces Tundra’s apricot active border with deep teal.
 
-![Solstice Daylight with Neovim, btop, a terminal and Folio on the lavender and dusty rose Solyaris wallpaper](preview.png)
+![Solstice Tundra with Neovim, btop, a terminal and Folio on the stone and deep teal Solyaris wallpaper](preview.png)
 
 ## Install
 
 ```bash
-omarchy theme install https://github.com/circumspace/omarchy-solstice-daylight-theme
+omarchy theme install https://github.com/circumspace/omarchy-solstice-tundra-theme
 ```
 
-Select **Solstice Daylight** in the theme picker. For a manual install, clone the repository instead:
+Select **Solstice Tundra** in the theme picker. For a manual install, clone the repository instead:
 
 ```bash
-git clone https://github.com/circumspace/omarchy-solstice-daylight-theme ~/.config/omarchy/themes/solstice-daylight
-omarchy theme set solstice-daylight
+git clone https://github.com/circumspace/omarchy-solstice-tundra-theme ~/.config/omarchy/themes/solstice-tundra
+omarchy theme set solstice-tundra
 ```
 
 ## Palette
 
 | Role | Color |
 | --- | --- |
-| Canvas | `#FFF7E9` |
+| Canvas | `#A6BDA0` |
 | Body text | `#000000` |
-| Focused window and terminal selection | `#B24D7A` |
+| Focused window and terminal selection | `#1F463F` |
 | Selected terminal text | `#FFFFFF` |
-| Inactive window | `#9497A6` |
-| Prompts and btop selected text | `#843860` |
-| btop selected row | `#DAC3D3` |
+| Inactive window | `#6B8681` |
+| Prompts and btop selected text | `#1F463F` |
+| btop selected row | `#F1BC7F` |
+| Bar background | `#12332D` |
+| Bar text | `#F3F7EC` |
 
-Omarchy generates the terminal, editor and shell palettes from [`colors.toml`](colors.toml). The six standard terminal hues and their six bright variants use deeper ink for emphasis. The lowest contrast among these twelve colors is 4.80:1 on the canvas. Selected text in btop has 4.69:1 contrast against its row.
+Omarchy generates the app palettes from [`colors.toml`](colors.toml); the theme’s [`shell.toml`](shell.toml) overrides the bar colors. Terminal hues use deeper ink for emphasis. The lowest contrast among the terminal colors is 4.68:1 on the canvas. Selected text in btop has 6.10:1 contrast against its row, and bar text has 12.57:1 contrast against its bar.
 
 ## Wallpapers and bar
 
-The preview shows **Solyaris** with the transparent top bar and four equally sized, undimmed windows. The theme leaves your bar layout, fonts, window corners and opacity settings alone.
+The preview shows **Solyaris** with Omarchy’s stock top bar set to opaque and four equally sized, undimmed windows. The theme leaves your bar layout, fonts, window corners and opacity settings alone. Use `omarchy bar background opaque` for a solid deep-teal bar; clear and glassy bars depend on the wallpaper behind them.
 
-The [eleven 6K wallpapers](backgrounds/) use [NsCDE](https://github.com/NsCDE/NsCDE) tile patterns at 8× scale. Their colors keep the clock, logo and workspace indicators visible through a clear bar. Cycle wallpapers with `omarchy theme bg next`. For a busy personal photo, try `omarchy bar background glassy` or `omarchy bar background opaque`. Use `omarchy bar background none` to return to a clear bar.
+The [eleven 6K wallpapers](backgrounds/) use [NsCDE](https://github.com/NsCDE/NsCDE) tile patterns at 8× scale. All eleven wallpapers use the same two-color pair: warm stone `#D8C29B` and deep teal `#3E6B63`. Cycle wallpapers with `omarchy theme bg next`. For a busy personal photo, use `omarchy bar background opaque`. Use `omarchy bar background none` to return to a clear bar.
 
 Captured with [Omarchy Theme Photograph](https://github.com/andreas-bylund/omarchy-theme-photograph).
 
